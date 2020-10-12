@@ -1,0 +1,1 @@
+![Manuscript coat of plates](http://manuscriptminiatures.com/media/cache/manuscriptminiatures.com/original/620-15_large.jpg)
